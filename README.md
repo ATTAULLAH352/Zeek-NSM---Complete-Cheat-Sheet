@@ -1,4 +1,3 @@
-```markdown
 # 🔹 Zeek Network Security Monitor - Complete Cheat Sheet
 
 A comprehensive guide to Zeek (formerly Bro) - an open-source network security monitoring tool for analyzing network traffic and detecting security threats.
@@ -26,7 +25,6 @@ zeekctl                     # Start ZeekControl module
 zeekctl status              # Check Zeek status
 zeekctl start               # Start Zeek
 zeekctl stop                # Stop Zeek
-```
 
 ### Processing PCAP Files
 ```bash
